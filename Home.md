@@ -1,5 +1,1 @@
-# My heading!
-normal text
-
-## My subheading
-more of it.
+This wiki serves as the process journal for my map.
